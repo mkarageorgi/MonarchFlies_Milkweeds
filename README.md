@@ -1,6 +1,6 @@
 # MonarchFlies_Milkweeds
 
-Code and data used in "Extreme target-site insensitivity in monarch ATPα expands dietary resistance across defended milkweeds" by Weksler et al. (under submission) 
+Code and data used in "Toxin resistance in the monarch butterfly expanded its milkweed host range" by Weksler et al. 2026
 
 ## Data Availability
 
